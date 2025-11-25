@@ -1,0 +1,17 @@
+[project]
+name = "prejet-certif"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "bcrypt>=5.0.0",
+    "fastapi>=0.122.0",
+    "jinja2>=3.1.6",
+    "passlib[bcrypt]>=1.7.4",
+    "pydantic[email]>=2.12.4",
+    "pyjwt>=2.10.1",
+    "python-jose>=3.5.0",
+    "sqlmodel>=0.0.27",
+    "uvicorn>=0.38.0",
+]

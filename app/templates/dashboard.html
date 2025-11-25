@@ -1,0 +1,20 @@
+{% extends "base.html" %}
+{% block title %}Dashboard{% endblock %}
+{% block content %}
+<h2>Bienvenue {{ user.username }}</h2>
+<p>Email : {{ user.email }}</p>
+
+<h3>Mes Groupes</h3>
+<ul>
+    {% for group in groups %}
+        <li>{{ group.name }} - {{ group.description }}</li>
+    {% endfor %}
+</ul>
+
+<h3>Mes Tâches</h3>
+<ul>
+    {% for task in tasks %}
+        <li>{{ task.title }} ({{ task.status }})</li>
+    {% endfor %}
+</ul>
+{% endblock %}
